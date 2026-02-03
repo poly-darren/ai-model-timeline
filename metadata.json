@@ -1,0 +1,5 @@
+{
+  "name": "AI Launch Timeline",
+  "description": "A dark-themed interactive timeline tracking upcoming AI model releases with gap analysis and company filtering.",
+  "requestFramePermissions": []
+}
